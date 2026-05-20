@@ -1,0 +1,14 @@
+C:\Users\Pablo González\Desktop\Practicas\TI7AplicacionAPI\TI7AplicacionAPI\obj\Debug\TI7AplicacionAPI.csproj.AssemblyReference.cache
+C:\Users\Pablo González\Desktop\Practicas\TI7AplicacionAPI\TI7AplicacionAPI\obj\Debug\TI7AplicacionAPI.Form1.resources
+C:\Users\Pablo González\Desktop\Practicas\TI7AplicacionAPI\TI7AplicacionAPI\obj\Debug\TI7AplicacionAPI.Properties.Resources.resources
+C:\Users\Pablo González\Desktop\Practicas\TI7AplicacionAPI\TI7AplicacionAPI\obj\Debug\TI7AplicacionAPI.csproj.GenerateResource.cache
+C:\Users\Pablo González\Desktop\Practicas\TI7AplicacionAPI\TI7AplicacionAPI\obj\Debug\TI7AplicacionAPI.csproj.CoreCompileInputs.cache
+C:\Users\Pablo González\Desktop\Practicas\TI7AplicacionAPI\TI7AplicacionAPI\bin\Debug\TI7AplicacionAPI.exe.config
+C:\Users\Pablo González\Desktop\Practicas\TI7AplicacionAPI\TI7AplicacionAPI\bin\Debug\TI7AplicacionAPI.exe
+C:\Users\Pablo González\Desktop\Practicas\TI7AplicacionAPI\TI7AplicacionAPI\bin\Debug\TI7AplicacionAPI.pdb
+C:\Users\Pablo González\Desktop\Practicas\TI7AplicacionAPI\TI7AplicacionAPI\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Pablo González\Desktop\Practicas\TI7AplicacionAPI\TI7AplicacionAPI\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Pablo González\Desktop\Practicas\TI7AplicacionAPI\TI7AplicacionAPI\obj\Debug\TI7Aplic.96D5AB29.Up2Date
+C:\Users\Pablo González\Desktop\Practicas\TI7AplicacionAPI\TI7AplicacionAPI\obj\Debug\TI7AplicacionAPI.exe
+C:\Users\Pablo González\Desktop\Practicas\TI7AplicacionAPI\TI7AplicacionAPI\obj\Debug\TI7AplicacionAPI.pdb
+C:\Users\Pablo González\Desktop\Practicas\TI7AplicacionAPI\TI7AplicacionAPI\obj\Debug\TI7AplicacionAPI.exe.config
